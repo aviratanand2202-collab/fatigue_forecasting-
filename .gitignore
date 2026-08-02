@@ -1,0 +1,7 @@
+.venv/
+.sixth/
+__pycache__/
+*.pyc
+output.log
+results/
+data/raw/
